@@ -31,7 +31,7 @@ class FixedCard extends StatelessWidget {
                 height: double.infinity,
                 child: Image.memory(
                   base64Decode(imageModel.base64),
-                  fit: BoxFit.contain,
+                                   fit: BoxFit.cover,
                 ),
               ),
             ),
